@@ -1,0 +1,9 @@
+# Core libraries imported by the project notebooks.
+# Versions are intentionally unpinned pending a verified environment capture.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+jupyterlab

@@ -1,0 +1,19 @@
+# Local datasets (download separately; see README)
+/rotten_tomatoes_movies.csv
+/rt_movies_clean.csv
+
+# Jupyter and Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
